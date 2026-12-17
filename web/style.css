@@ -1,0 +1,14 @@
+:root { color-scheme: light dark; --accent: #0f766e; }
+body { font: 16px/1.6 system-ui, sans-serif; margin: 0; }
+main { max-width: 760px; margin: auto; padding: 2rem 1rem; }
+h1 { color: var(--accent); margin-bottom: 0; }
+form, label { display: grid; gap: .4rem; }
+form { gap: 1rem; }
+textarea, select, input { font: inherit; padding: .5rem; }
+button, #download { background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: .7rem 1rem; font: inherit; cursor: pointer; }
+button:disabled { opacity: .5; }
+#download { display: inline-block; text-decoration: none; }
+#agents li { text-transform: capitalize; }
+#agents pre { text-transform: none; }
+pre, #report { white-space: pre-wrap; overflow-wrap: anywhere; }
+pre { max-height: 220px; overflow: auto; }

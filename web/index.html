@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AgentFlow AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>AgentFlow AI</h1>
+    <p>Five agents research your question and write a cited report.</p>
+    <form id="form">
+      <label>Research query <textarea name="query" rows="4" required minlength="10" maxlength="4000"></textarea></label>
+      <label>Mode <select name="mode"><option>Web</option><option>PDF</option><option>Combined</option></select></label>
+      <label>PDF files <input type="file" name="files" accept=".pdf" multiple></label>
+      <button>Run research</button>
+    </form>
+    <p id="message" role="status"></p>
+    <ol id="agents"></ol>
+    <section id="result" hidden>
+      <p id="verdict"></p>
+      <a id="download">Download PDF</a>
+      <div id="report"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
